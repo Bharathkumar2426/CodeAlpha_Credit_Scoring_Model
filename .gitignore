@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# Backups and temporary files
+backup/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Sensitive / environment files
+.env
+*.secrets

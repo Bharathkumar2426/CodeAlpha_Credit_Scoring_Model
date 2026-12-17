@@ -1,0 +1,35 @@
+============================================================
+LOGISTIC REGRESSION
+============================================================
+Train Accuracy: 0.7837 | Train ROC-AUC: 0.8329
+Test  Accuracy: 0.7800 | Test  ROC-AUC: 0.8040
+Generalization Assessment: Well generalized (minimal train-test gap)
+
+Test Classification Report:
+              precision    recall  f1-score   support
+
+ Good Credit       0.82      0.89      0.85       140
+  Bad Credit       0.67      0.53      0.59        60
+
+    accuracy                           0.78       200
+   macro avg       0.74      0.71      0.72       200
+weighted avg       0.77      0.78      0.77       200
+
+
+============================================================
+RANDOM FOREST
+============================================================
+Train Accuracy: 1.0000 | Train ROC-AUC: 1.0000
+Test  Accuracy: 0.7600 | Test  ROC-AUC: 0.7949
+Generalization Assessment: High overfitting (unconstrained max_depth=None memorized training folds)
+
+Test Classification Report:
+              precision    recall  f1-score   support
+
+ Good Credit       0.78      0.92      0.84       140
+  Bad Credit       0.68      0.38      0.49        60
+
+    accuracy                           0.76       200
+   macro avg       0.73      0.65      0.67       200
+weighted avg       0.75      0.76      0.74       200
+

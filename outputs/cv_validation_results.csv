@@ -1,0 +1,3 @@
+Model,CV_Folds,CV_Accuracy_Mean,CV_Precision_Mean,CV_Recall_Mean,CV_F1_Mean,CV_ROC_AUC_Mean,CV_ROC_AUC_Std
+Logistic Regression,5,0.7375,0.5833,0.4333,0.494,0.7708,0.0534
+Random Forest,5,0.7512,0.5898,0.5667,0.5763,0.7926,0.0406
